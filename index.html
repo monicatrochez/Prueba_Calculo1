@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introducción a la Ingeniería de Sistemas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">
+                <i class="bi bi-cpu"></i> Ingeniería de Sistemas
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#generalidades">Generalidades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#recomendados">Recomendados</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#comunicacion">Comunicación</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contenidos">Contenidos</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Unidades
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#unidad1">Unidad 1: Introducción</a></li>
+                            <li><a class="dropdown-item" href="#unidad2">Unidad 2: Conceptos de Sistemas</a></li>
+                            <li><a class="dropdown-item" href="#unidad3">Unidad 3: Sistemas Numéricos</a></li>
+                            <li><a class="dropdown-item" href="#unidad4">Unidad 4: Hardware y Software</a></li>
+                            <li><a class="dropdown-item" href="#unidad5">Unidad 5: Proyecto Final</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-3">Introducción a la Ingeniería de Sistemas</h1>
+            <p class="lead">Código: 411072 | 3 Créditos | Segundo Semestre 2024</p>
+            <div class="mt-4">
+                <span class="badge bg-light text-dark me-2">Universidad de Córdoba</span>
+                <span class="badge bg-light text-dark me-2">Ingeniería de Sistemas</span>
+                <span class="badge bg-light text-dark">Pregrado</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bienvenida de Flora -->
+    <div class="container">
+        <div class="flora-welcome">
+            <div class="flora-avatar">
+                <i class="bi bi-robot"></i>
+            </div>
+            <h3 class="mb-3">¡Hola! Soy Flora 🌸</h3>
+            <p class="mb-0">
+                ¡Bienvenido al curso de Introducción a la Ingeniería de Sistemas! Estoy aquí para acompañarte 
+                en este emocionante viaje de aprendizaje. Juntos exploraremos los fundamentos de esta fascinante 
+                disciplina que transforma ideas en soluciones tecnológicas innovadoras. ¡Vamos a comenzar esta aventura!
+            </p>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Sección Generalidades -->
+        <section id="generalidades" class="section-card">
+            <h2 class="section-title">
+                <i class="bi bi-info-circle"></i> Generalidades
+            </h2>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <h4><i class="bi bi-book"></i> Justificación</h4>
+                    <p class="text-muted">
+                        Para el estudiante es importante conocer todos los elementos del área de estudio de su carrera, 
+                        por ende, se hace necesario que se aborden de una manera fácil todos los conceptos que atañen 
+                        a dichas áreas.
+                    </p>
+                    <p class="text-muted">
+                        Conocer los elementos de la carrera de ingeniería de sistemas le permitirán al alumno comenzar 
+                        a enfocar cuáles son sus preferencias profesionales que le permitirán definir más adelante sus 
+                        perfiles de desempeño.
+                    </p>
+                    <p class="text-muted">
+                        El curso de introducción aborda los componentes de ingeniería aplicada que se desarrollaran 
+                        durante toda la carrera para tener un enfoque completo de lo va a cursar el ingeniero de sistemas.
+                    </p>
+                </div>
+                
+                <div class="col-md-6">
+                    <h4><i class="bi bi-bullseye"></i> Objetivos</h4>
+                    
+                    <div class="objective-item">
+                        <strong>Objetivo General:</strong>
+                        <p class="mb-0">Ofrecer al estudiante una visión general del contenido de la carrera, sus perspectivas 
+                        de trabajo y el desarrollo de la ingeniería de sistemas.</p>
+                    </div>
+                    
+                    <h5 class="mt-3">Objetivos Específicos:</h5>
+                    <ul class="list-unstyled">
+                        <li class="objective-item">
+                            <i class="bi bi-check-circle text-success"></i> Entender los conceptos fundamentales de la ingeniería de sistemas.
+                        </li>
+                        <li class="objective-item">
+                            <i class="bi bi-check-circle text-success"></i> Sensibilizar al estudiante con respecto a la importancia de su carrera para la sociedad.
+                        </li>
+                        <li class="objective-item">
+                            <i class="bi bi-check-circle text-success"></i> Determinar la influencia de la ingeniería de sistemas en las organizaciones.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Recomendados -->
+        <section id="recomendados" class="section-card">
+            <h2 class="section-title">
+                <i class="bi bi-star"></i> Recomendados
+            </h2>
+            
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="bi bi-clock"></i> Distribución del Tiempo
+                            </h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span>Horas de acompañamiento docente:</span>
+                                    <strong>48</strong>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span>Horas de trabajo independiente:</span>
+                                    <strong>48</strong>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span>Horas trabajo tutorial presencial:</span>
+                                    <strong>36</strong>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span>Horas trabajo autónomo:</span>
+                                    <strong>12</strong>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="bi bi-geo-alt"></i> Información del Curso
+                            </h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">
+                                    <strong>Lugares de desarrollo:</strong><br>
+                                    Montería, Lorica, Sahagún
+                                </li>
+                                <li class="list-group-item">
+                                    <strong>Año:</strong> 2024
+                                </li>
+                                <li class="list-group-item">
+                                    <strong>Periodo académico:</strong> Segundo
+                                </li>
+                                <li class="list-group-item">
+                                    <strong>Semestre:</strong> I
+                                </li>
+                                <li class="list-group-item">
+                                    <strong>Modalidad:</strong> Presencial
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="bi bi-trophy"></i> Competencias Transversales
+                            </h5>
+                            <div class="mt-3">
+                                <span class="competency-badge">Comunicativa</span>
+                                <span class="competency-badge">Razonamiento Cuantitativo</span>
+                                <span class="competency-badge">Inglés</span>
+                                <span class="competency-badge">Ciudadana</span>
+                                <span class="competency-badge">Investigativa</span>
+                                <span class="competency-badge">Emprendimiento</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Comunicación -->
+        <section id="comunicacion" class="section-card">
+            <h2 class="section-title">
+                <i class="bi bi-chat-dots"></i> Comunicación
+            </h2>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <h4><i class="bi bi-megaphone"></i> Metodología de Enseñanza</h4>
+                    <ul>
+                        <li>Explicación de las temáticas del curso en los encuentros síncronos entre el docente y los estudiantes</li>
+                        <li>Desarrollo de talleres, evaluaciones, laboratorios y actividades prácticas (grupales e individuales)</li>
+                        <li>Resolución de problemas de programación</li>
+                        <li>Explicaciones síncronas y asíncronas de las temáticas abordadas</li>
+                        <li>Solución de dudas asociadas a las actividades asignadas</li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-6">
+                    <h4><i class="bi bi-people"></i> Actividades de Aprendizaje</h4>
+                    <div class="row">
+                        <div class="col-6">
+                            <h6>Acompañamiento Docente:</h6>
+                            <ul>
+                                <li>Explicaciones síncronas</li>
+                                <li>Explicaciones asíncronas</li>
+                                <li>Solución de dudas</li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <h6>Trabajo Independiente:</h6>
+                            <ul>
+                                <li>Lectura y estudio</li>
+                                <li>Visualización de recursos</li>
+                                <li>Desarrollo de actividades</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Contenidos -->
+        <section id="contenidos" class="section-card">
+            <h2 class="section-title">
+                <i class="bi bi-journal-text"></i> Contenidos
+            </h2>
+            
+            <div class="row">
+                <div class="col-md-12">
+                    <h4><i class="bi bi-bookmark"></i> Bibliografía</h4>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <ul class="list-group">
+                                <li class="list-group-item">
+                                    <strong>Norton, Peter</strong> - Introducción a la Computación, McGraw-Hill, 1995
+                                </li>
+                                <li class="list-group-item">
+                                    <strong>Hall, a</strong> - Ingeniería de Sistemas, México; Cecsa, 1972
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <ul class="list-group">
+                                <li class="list-group-item">
+                                    <strong>Alcalde, Eduardo</strong> - Informática Básica, Mc Graw Hill
+                                </li>
+                                <li class="list-group-item">
+                                    <strong>Long, Larry</strong> - Introduction to computers and information processing, New Jersey: Prentice-Hall, 1984
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Unidades -->
+        <section id="unidades" class="section-card">
+            <h2 class="section-title">
+                <i class="bi bi-collection"></i> Unidades de Aprendizaje
+            </h2>
+            
+            <div class="row">
+                <div class="col-12">
+                    <!-- Unidad 1 -->
+                    <div id="unidad1" class="unit-card">
+                        <h4><i class="bi bi-1-circle-fill text-primary"></i> Unidad 1: Introducción y Perspectivas de la Carrera</h4>
+                        <p><strong>Duración:</strong> 3 semanas</p>
+                        
+                        <h5>Contenidos:</h5>
+                        <ul>
+                            <li>Tema 1: ¿Qué es la Ingeniería de Sistemas?</li>
+                            <li>Tema 2: Áreas de Aplicación y Rol del Ingeniero de Sistemas</li>
+                            <li>Tema 3: Perspectivas Laborales y Ética Profesional</li>
+                        </ul>
+                        
+                        <h5>Resultado de Aprendizaje:</h5>
+                        <p>Al finalizar este tema, el estudiante será capaz de describir los fundamentos de la Ingeniería de Sistemas, 
+                        identificar las áreas de desarrollo profesional y valorar la importancia de la disciplina en el contexto 
+                        tecnológico y social, proyectando su rol como futuro profesional en esta área.</p>
+                        
+                        <h5>Evidencias:</h5>
+                        <ul>
+                            <li>Ensayo sobre los Fundamentos y Áreas de Aplicación de la Ingeniería de Sistemas</li>
+                            <li>Foro de Discusión sobre la Ética Profesional y las Perspectivas Laborales</li>
+                        </ul>
+                    </div>
+
+                    <!-- Unidad 2 -->
+                    <div id="unidad2" class="unit-card">
+                        <h4><i class="bi bi-2-circle-fill text-primary"></i> Unidad 2: Conceptos de Sistemas</h4>
+                        <p><strong>Duración:</strong> 3 semanas</p>
+                        
+                        <h5>Contenidos:</h5>
+                        <ul>
+                            <li>Tema 1: Definición y Componentes de un Sistema</li>
+                            <li>Tema 2: Clasificación de los Sistemas</li>
+                            <li>Tema 3: Enfoque de Sistemas en la Resolución de Problemas</li>
+                        </ul>
+                        
+                        <h5>Resultado de Aprendizaje:</h5>
+                        <p>El estudiante será capaz de analizar y describir los conceptos fundamentales de sistemas, 
+                        identificando sus componentes principales (entrada, proceso y salida), y aplicándolos para 
+                        modelar y resolver problemas básicos relacionados con sistemas en el ámbito de la ingeniería.</p>
+                        
+                        <h5>Evidencias:</h5>
+                        <ul>
+                            <li>Mapa Conceptual sobre los Componentes y Clasificación de los Sistemas</li>
+                            <li>Resolución de un Caso Práctico utilizando el Enfoque de Sistemas</li>
+                        </ul>
+                    </div>
+
+                    <!-- Unidad 3 -->
+                    <div id="unidad3" class="unit-card">
+                        <h4><i class="bi bi-3-circle-fill text-primary"></i> Unidad 3: Sistemas Numéricos</h4>
+                        <p><strong>Duración:</strong> 3 semanas</p>
+                        
+                        <h5>Contenidos:</h5>
+                        <ul>
+                            <li>Tema 1: Representación de Números en Diferentes Sistemas Numéricos</li>
+                            <li>Tema 2: Operaciones en Sistemas Numéricos</li>
+                            <li>Tema 3: Aplicaciones de los Sistemas Numéricos en Ingeniería de Sistemas</li>
+                        </ul>
+                        
+                        <h5>Resultado de Aprendizaje:</h5>
+                        <p>El estudiante será capaz de analizar y representar datos utilizando diferentes sistemas de numeración 
+                        (binario, octal, decimal y hexadecimal), comprendiendo sus fundamentos, conversiones, y aplicaciones 
+                        en el ámbito de la ingeniería de sistemas.</p>
+                        
+                        <h5>Evidencias:</h5>
+                        <ul>
+                            <li>Evaluación Escrita sobre Fundamentos y Conversiones entre Sistemas Numéricos</li>
+                            <li>Taller de Aplicaciones y Operaciones en Sistemas Numéricos</li>
+                        </ul>
+                    </div>
+
+                    <!-- Unidad 4 -->
+                    <div id="unidad4" class="unit-card">
+                        <h4><i class="bi bi-4-circle-fill text-primary"></i> Unidad 4: Hardware y Software</h4>
+                        <p><strong>Duración:</strong> 3 semanas</p>
+                        
+                        <h5>Contenidos:</h5>
+                        <ul>
+                            <li>Tema 1: Componentes básicos del hardware y su funcionamiento</li>
+                            <li>Tema 2: Tipos de software y su relación con el hardware</li>
+                            <li>Tema 3: Arquitectura y evolución de hardware y software</li>
+                        </ul>
+                        
+                        <h5>Resultado de Aprendizaje:</h5>
+                        <p>El estudiante será capaz de identificar y diferenciar los componentes de hardware y software que 
+                        conforman un sistema informático, describiendo sus funciones principales y su interacción en la 
+                        resolución de problemas básicos en el ámbito de la ingeniería de sistemas.</p>
+                        
+                        <h5>Evidencias:</h5>
+                        <ul>
+                            <li>Exposición sobre Componentes Básicos del Hardware y su Relación con el Software</li>
+                            <li>Exposición sobre Arquitectura y Evolución de Hardware y Software</li>
+                        </ul>
+                    </div>
+
+                    <!-- Unidad 5 -->
+                    <div id="unidad5" class="unit-card">
+                        <h4><i class="bi bi-5-circle-fill text-primary"></i> Unidad 5: Proyecto Final</h4>
+                        <p><strong>Duración:</strong> 4 semanas</p>
+                        
+                        <h5>Contenidos:</h5>
+                        <ul>
+                            <li>Tema 1: Identificación y Análisis del Problema</li>
+                            <li>Tema 2: Diseño de la Solución</li>
+                            <li>Tema 3: Desarrollo y Presentación del Proyecto</li>
+                        </ul>
+                        
+                        <h5>Resultado de Aprendizaje:</h5>
+                        <p>El estudiante será capaz de desarrollar y presentar un proyecto final que resuelva un problema 
+                        identificado de forma simple, didáctica y aplicando principios básicos de la ingeniería de sistemas, 
+                        integrando herramientas y metodologías vistas durante el curso para proponer una solución funcional 
+                        y efectiva.</p>
+                        
+                        <h5>Evidencias:</h5>
+                        <ul>
+                            <li>Seguimiento y presentación de proyecto final</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Universidad de Córdoba</h5>
+                    <p>Facultad de Ingeniería<br>
+                    Programa de Ingeniería de Sistemas<br>
+                    Código: FDOC-088 VERSIÓN: 05</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h5>Información del Curso</h5>
+                    <p>Código: 411072<br>
+                    Créditos: 3<br>
+                    Elaborado por: Pierre Peña - Alexander Fernandez</p>
+                </div>
+            </div>
+            <hr class="bg-white">
+            <div class="text-center">
+                <p>&copy; 2024 Universidad de Córdoba. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Scroll to Top -->
+    <button class="scroll-to-top" id="scrollTopBtn">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
